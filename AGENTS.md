@@ -1,7 +1,7 @@
 # Плагин QGIS «DXF с атрибутами»
 
 Устройство и возможности — в `README.md`. Общие правила модулей компании — в
-`~/Projects/QGIS/CLAUDE.md`.
+`~/Projects/01_altan/qgis/CLAUDE.md`.
 
 ## Как выпускать версию
 
@@ -93,7 +93,7 @@
 - Проверка DXF строгим валидатором: `ezdxf` (`ezdxf.recover.readfile` + `audit`)
   во временном venv вне QGIS; в модуль `ezdxf` не входит.
 - Кнопка, пункт меню и панель — общие «Альтан-Эко»: `altan_toolbar.py` и
-  `altan_logo.svg` копируются из `~/Projects/QGIS/shared/` без изменений.
+  `altan_logo.svg` копируются из `~/Projects/01_altan/qgis/shared/` без изменений.
 - Сборки 3.44+ и 4.x устроены иначе: python в `Contents/MacOS/python3.12`,
   нужен `PYTHONHOME=Contents/Frameworks`, python QGIS в `Contents/Resources/qgis/python`.
   `tests/run_tests.sh` это учитывает; другая версия — `QGIS_APP=…`.
